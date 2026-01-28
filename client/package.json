@@ -1,0 +1,14 @@
+{
+  "type": "module",
+  "scripts": {
+    "test": "npx ts-node test.ts"
+  },
+  "dependencies": {
+    "@types/node": "^25.0.10",
+    "dotenv": "^17.2.3",
+    "fs": "^0.0.1-security",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "viem": "^2.45.0"
+  }
+}
